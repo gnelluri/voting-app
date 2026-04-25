@@ -1,0 +1,10 @@
+target/
+.git/
+.gitignore
+README.md
+TODO.md
+*.md
+mvnw
+mvnw.cmd
+.dockerignore
+Dockerfile
